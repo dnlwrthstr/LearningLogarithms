@@ -8,7 +8,7 @@ Status: ☐ planned · ◐ in progress · ☑ done.
 - **C:** [LearningCalculus](https://github.com/dnlwrthstr/LearningCalculus), `hypersklill/…` or `coursera/…`
 - **P:** [LearningProbability](https://github.com/dnlwrthstr/LearningProbability), `coursera/…`
 - **F:** [LearningMathFinance](https://github.com/dnlwrthstr/LearningMathFinance), `modules/…`
-- **N:** [LearningNeuralNetworks](https://github.com/dnlwrthstr/LearningNeuralNetworks), `prerequisites/…`
+- **N:** [LearningNeuralNetworks](https://github.com/dnlwrthstr/LearningNeuralNetworks), `00_prerequisites/…`
 - **L:** [LearningLinearAlgebra](https://github.com/dnlwrthstr/LearningLinearAlgebra), `coursera/…`
 - **Z:** [LearningComplexNumbers](https://github.com/dnlwrthstr/LearningComplexNumbers), `modules/…`
 - **—**: needs only earlier notebooks in this repository.
@@ -69,7 +69,7 @@ Status: ☐ planned · ◐ in progress · ☑ done.
 | 01 | [Bits, digits and counting: how many questions, how many digits](./modules/05_information_and_probability/01_bits_digits_and_counting.ipynb) | — | ☑ |
 | 02 | [Information and entropy: surprise is $-\log_2 p$](./modules/05_information_and_probability/02_entropy_and_information.ipynb) | P: `coursera/02_discribing_distribution/03_expected_value_of_a_function` | ☑ |
 | 03 | [Log-likelihood: why we maximize $\sum \ln p$ instead of $\prod p$](./modules/05_information_and_probability/03_log_likelihood_and_mle.ipynb) | P: `coursera/05_point_estimation/01_intro_to_maximum_likelihood` | ☑ |
-| 04 | [Cross-entropy, KL divergence and softmax](./modules/05_information_and_probability/04_cross_entropy_kl_and_softmax.ipynb) | N: `prerequisites/07_softmax_and_cross_entropy` | ☑ |
+| 04 | [Cross-entropy, KL divergence and softmax](./modules/05_information_and_probability/04_cross_entropy_kl_and_softmax.ipynb) | N: `00_prerequisites/07_softmax_and_cross_entropy` | ☑ |
 | 05 | [Multiplicative processes: the log-normal distribution and Benford's law](./modules/05_information_and_probability/05_lognormal_and_benfords_law.ipynb) | P: `coursera/01_probability_distribution/10_normal_distribution` | ☑ |
 
 ## 06 Applications
